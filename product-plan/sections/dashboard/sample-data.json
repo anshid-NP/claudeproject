@@ -1,0 +1,235 @@
+{
+  "_meta": {
+    "models": {
+      "DashboardStats": "Aggregated summary metrics across all tracked accounts and content.",
+      "ContentItem": "A unified content item representing a post, video, or carousel for display in scroll rows.",
+      "ActivityEvent": "A recent event in the system such as a new post detected or an account status change."
+    },
+    "relationships": [
+      "ContentItem references a TrackedAccount by accountId",
+      "ActivityEvent may reference a TrackedAccount or ContentItem"
+    ]
+  },
+  "stats": {
+    "totalAccounts": 8,
+    "activeAccounts": 6,
+    "pausedAccounts": 2,
+    "totalPosts": 147,
+    "totalVideos": 89,
+    "totalCarousels": 62,
+    "totalLikes": 842300,
+    "totalComments": 28400,
+    "totalShares": 67200,
+    "averageEngagementRate": 5.43
+  },
+  "topPerforming": [
+    {
+      "id": "tp-001",
+      "type": "post",
+      "accountId": "ta-005",
+      "accountUsername": "urban_sketcher",
+      "accountAvatar": "https://i.pravatar.cc/150?u=urbansketcher",
+      "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/sketch5/400/400",
+      "caption": "Quick pen sketch of the old bookshop on Elm Street.",
+      "engagementRate": 10.81,
+      "publishedAt": "2026-03-15T16:45:00Z"
+    },
+    {
+      "id": "tp-002",
+      "type": "carousel",
+      "accountId": "ta-005",
+      "accountUsername": "urban_sketcher",
+      "accountAvatar": "https://i.pravatar.cc/150?u=urbansketcher",
+      "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/car3-s1/400/400",
+      "caption": "Sketchbook dump — six pages from this week.",
+      "engagementRate": 10.31,
+      "publishedAt": "2026-03-14T15:30:00Z"
+    },
+    {
+      "id": "tp-003",
+      "type": "video",
+      "accountId": "ta-008",
+      "accountUsername": "minimaldesigns_",
+      "accountAvatar": "https://i.pravatar.cc/150?u=minimaldesigns",
+      "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/minimal-vid6/400/400",
+      "caption": "Process reel: designing a brand identity from scratch.",
+      "engagementRate": 8.69,
+      "publishedAt": "2026-03-13T18:30:00Z"
+    },
+    {
+      "id": "tp-004",
+      "type": "carousel",
+      "accountId": "ta-008",
+      "accountUsername": "minimaldesigns_",
+      "accountAvatar": "https://i.pravatar.cc/150?u=minimaldesigns",
+      "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/car7-s1/400/400",
+      "caption": "Full case study walkthrough — discovery to handoff.",
+      "engagementRate": 8.06,
+      "publishedAt": "2026-03-09T14:00:00Z"
+    },
+    {
+      "id": "tp-005",
+      "type": "video",
+      "accountId": "ta-003",
+      "accountUsername": "techpulse_daily",
+      "accountAvatar": "https://i.pravatar.cc/150?u=techpulse",
+      "platform": "twitter",
+      "thumbnailUrl": "https://picsum.photos/seed/tech-vid4/400/400",
+      "caption": "Quick demo of the new Claude features.",
+      "engagementRate": 7.12,
+      "publishedAt": "2026-03-14T15:00:00Z"
+    },
+    {
+      "id": "tp-006",
+      "type": "post",
+      "accountId": "ta-003",
+      "accountUsername": "techpulse_daily",
+      "accountAvatar": "https://i.pravatar.cc/150?u=techpulse",
+      "platform": "twitter",
+      "thumbnailUrl": "https://picsum.photos/seed/tech7/400/400",
+      "caption": "Early access to the new Claude model — benchmark results.",
+      "engagementRate": 6.75,
+      "publishedAt": "2026-03-12T11:15:00Z"
+    }
+  ],
+  "mostRecent": [
+    {
+      "id": "mr-001",
+      "type": "video",
+      "accountId": "ta-002",
+      "accountUsername": "chloedances",
+      "accountAvatar": "https://i.pravatar.cc/150?u=chloedances",
+      "platform": "tiktok",
+      "thumbnailUrl": "https://picsum.photos/seed/dance-vid1/400/400",
+      "caption": "New choreo just dropped!",
+      "engagementRate": 4.93,
+      "publishedAt": "2026-03-17T10:30:00Z"
+    },
+    {
+      "id": "mr-002",
+      "type": "post",
+      "accountId": "ta-001",
+      "accountUsername": "naturewanderer",
+      "accountAvatar": "https://i.pravatar.cc/150?u=naturewanderer",
+      "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/mountain1/400/400",
+      "caption": "Golden hour at the summit.",
+      "engagementRate": 4.82,
+      "publishedAt": "2026-03-17T07:45:00Z"
+    },
+    {
+      "id": "mr-003",
+      "type": "video",
+      "accountId": "ta-006",
+      "accountUsername": "comedy_bytes",
+      "accountAvatar": "https://i.pravatar.cc/150?u=comedybytes",
+      "platform": "tiktok",
+      "thumbnailUrl": "https://picsum.photos/seed/comedy-vid7/400/400",
+      "caption": "When the client says 'make the logo bigger'",
+      "engagementRate": 4.50,
+      "publishedAt": "2026-03-17T08:00:00Z"
+    },
+    {
+      "id": "mr-004",
+      "type": "carousel",
+      "accountId": "ta-002",
+      "accountUsername": "chloedances",
+      "accountAvatar": "https://i.pravatar.cc/150?u=chloedances",
+      "platform": "tiktok",
+      "thumbnailUrl": "https://picsum.photos/seed/car4-s1/400/400",
+      "caption": "Before / during / after rehearsal.",
+      "engagementRate": 3.21,
+      "publishedAt": "2026-03-17T11:00:00Z"
+    },
+    {
+      "id": "mr-005",
+      "type": "post",
+      "accountId": "ta-008",
+      "accountUsername": "minimaldesigns_",
+      "accountAvatar": "https://i.pravatar.cc/150?u=minimaldesigns",
+      "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/minimal6/400/400",
+      "caption": "Less, but better.",
+      "engagementRate": 5.27,
+      "publishedAt": "2026-03-16T19:00:00Z"
+    },
+    {
+      "id": "mr-006",
+      "type": "video",
+      "accountId": "ta-006",
+      "accountUsername": "comedy_bytes",
+      "accountAvatar": "https://i.pravatar.cc/150?u=comedybytes",
+      "platform": "tiktok",
+      "thumbnailUrl": "https://picsum.photos/seed/comedy-vid3/400/400",
+      "caption": "POV: You explain to your non-tech friend what an API is",
+      "engagementRate": 4.29,
+      "publishedAt": "2026-03-16T12:15:00Z"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "act-001",
+      "type": "new_post",
+      "message": "New carousel detected from @chloedances",
+      "timestamp": "2026-03-17T11:02:00Z"
+    },
+    {
+      "id": "act-002",
+      "type": "new_post",
+      "message": "New video detected from @chloedances",
+      "timestamp": "2026-03-17T10:32:00Z"
+    },
+    {
+      "id": "act-003",
+      "type": "new_post",
+      "message": "New video detected from @comedy_bytes",
+      "timestamp": "2026-03-17T08:05:00Z"
+    },
+    {
+      "id": "act-004",
+      "type": "new_post",
+      "message": "New post detected from @naturewanderer",
+      "timestamp": "2026-03-17T07:48:00Z"
+    },
+    {
+      "id": "act-005",
+      "type": "account_paused",
+      "message": "Tracking paused for @fitfuel_recipes",
+      "timestamp": "2026-03-16T22:10:00Z"
+    },
+    {
+      "id": "act-006",
+      "type": "new_post",
+      "message": "New post detected from @minimaldesigns_",
+      "timestamp": "2026-03-16T19:03:00Z"
+    },
+    {
+      "id": "act-007",
+      "type": "new_post",
+      "message": "New post detected from @naturewanderer",
+      "timestamp": "2026-03-16T14:25:00Z"
+    },
+    {
+      "id": "act-008",
+      "type": "account_added",
+      "message": "Started tracking @minimaldesigns_ on Instagram",
+      "timestamp": "2026-03-16T12:00:00Z"
+    },
+    {
+      "id": "act-009",
+      "type": "new_post",
+      "message": "New video detected from @comedy_bytes",
+      "timestamp": "2026-03-16T12:18:00Z"
+    },
+    {
+      "id": "act-010",
+      "type": "account_resumed",
+      "message": "Tracking resumed for @wanderlust_jay",
+      "timestamp": "2026-03-15T09:30:00Z"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "models": {
+      "WatchlistGroup": "A named collection for organizing saved content items.",
+      "WatchlistItem": "A saved reference to a content item, optionally assigned to a group."
+    },
+    "relationships": [
+      "Each WatchlistItem references one ContentItem by contentId",
+      "Each WatchlistItem optionally belongs to one WatchlistGroup"
+    ]
+  },
+  "groups": [
+    { "id": "wg-001", "name": "Competitor Analysis", "color": "indigo", "createdAt": "2026-02-15T10:00:00Z" },
+    { "id": "wg-002", "name": "Content Inspiration", "color": "rose", "createdAt": "2026-02-20T14:30:00Z" },
+    { "id": "wg-003", "name": "Trending Formats", "color": "emerald", "createdAt": "2026-03-01T09:00:00Z" }
+  ],
+  "watchlistItems": [
+    { "id": "wi-001", "contentId": "post-001", "groupId": "wg-001", "savedAt": "2026-03-10T08:00:00Z", "note": "Good caption structure" },
+    { "id": "wi-002", "contentId": "vid-001", "groupId": "wg-003", "savedAt": "2026-03-11T12:00:00Z" },
+    { "id": "wi-003", "contentId": "post-005", "groupId": "wg-002", "savedAt": "2026-03-12T15:00:00Z", "note": "Sketch style to reference" },
+    { "id": "wi-004", "contentId": "vid-003", "groupId": null, "savedAt": "2026-03-13T09:30:00Z" },
+    { "id": "wi-005", "contentId": "car-001", "groupId": "wg-001", "savedAt": "2026-03-14T11:00:00Z", "note": "High engagement carousel" },
+    { "id": "wi-006", "contentId": "post-006", "groupId": "wg-002", "savedAt": "2026-03-15T16:00:00Z" },
+    { "id": "wi-007", "contentId": "vid-006", "groupId": "wg-003", "savedAt": "2026-03-16T10:00:00Z" },
+    { "id": "wi-008", "contentId": "car-003", "groupId": null, "savedAt": "2026-03-17T08:00:00Z" }
+  ]
+}

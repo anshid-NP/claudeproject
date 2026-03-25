@@ -1,0 +1,118 @@
+{
+  "_meta": {
+    "models": {
+      "TrackedAccount": "A social media account being monitored by the user. Each account belongs to a platform and tracks content over time.",
+      "Platform": "A supported social media platform — Instagram, TikTok, or Twitter."
+    },
+    "relationships": [
+      "Each TrackedAccount belongs to one Platform",
+      "A user can have many TrackedAccounts across different platforms"
+    ]
+  },
+  "trackedAccounts": [
+    {
+      "id": "ta-001",
+      "username": "naturewanderer",
+      "displayName": "Nature Wanderer",
+      "avatar": "https://i.pravatar.cc/150?u=naturewanderer",
+      "platform": "instagram",
+      "status": "active",
+      "followers": 284300,
+      "totalPostsTracked": 147,
+      "lastActivityDate": "2026-03-16T14:22:00Z",
+      "notes": "Great landscape photography account",
+      "tags": ["photography", "nature"]
+    },
+    {
+      "id": "ta-002",
+      "username": "chloedances",
+      "displayName": "Chloe Martin",
+      "avatar": "https://i.pravatar.cc/150?u=chloedances",
+      "platform": "tiktok",
+      "status": "active",
+      "followers": 1420000,
+      "totalPostsTracked": 312,
+      "lastActivityDate": "2026-03-17T09:05:00Z",
+      "notes": "",
+      "tags": ["dance", "trending"]
+    },
+    {
+      "id": "ta-003",
+      "username": "techpulse_daily",
+      "displayName": "Tech Pulse Daily",
+      "avatar": "https://i.pravatar.cc/150?u=techpulse",
+      "platform": "twitter",
+      "status": "active",
+      "followers": 89500,
+      "totalPostsTracked": 58,
+      "lastActivityDate": "2026-03-15T20:11:00Z",
+      "notes": "Covers AI and startup news. Good for reposting insights.",
+      "tags": ["tech", "news"]
+    },
+    {
+      "id": "ta-004",
+      "username": "fitfuel_recipes",
+      "displayName": "Fit Fuel Recipes",
+      "avatar": "https://i.pravatar.cc/150?u=fitfuel",
+      "platform": "instagram",
+      "status": "paused",
+      "followers": 67200,
+      "totalPostsTracked": 93,
+      "lastActivityDate": "2026-02-28T11:30:00Z",
+      "notes": "Paused — not posting frequently anymore",
+      "tags": ["food", "fitness"]
+    },
+    {
+      "id": "ta-005",
+      "username": "urban_sketcher",
+      "displayName": "Urban Sketcher",
+      "avatar": "https://i.pravatar.cc/150?u=urbansketcher",
+      "platform": "instagram",
+      "status": "active",
+      "followers": 41800,
+      "totalPostsTracked": 76,
+      "lastActivityDate": "2026-03-14T16:45:00Z",
+      "notes": "",
+      "tags": ["art"]
+    },
+    {
+      "id": "ta-006",
+      "username": "comedy_bytes",
+      "displayName": "Comedy Bytes",
+      "avatar": "https://i.pravatar.cc/150?u=comedybytes",
+      "platform": "tiktok",
+      "status": "active",
+      "followers": 530000,
+      "totalPostsTracked": 204,
+      "lastActivityDate": "2026-03-17T07:30:00Z",
+      "notes": "Short-form comedy skits, very consistent posting schedule",
+      "tags": ["comedy", "entertainment"]
+    },
+    {
+      "id": "ta-007",
+      "username": "wanderlust_jay",
+      "displayName": "Jay Patel",
+      "avatar": "https://i.pravatar.cc/150?u=wanderlustjay",
+      "platform": "twitter",
+      "status": "paused",
+      "followers": 23100,
+      "totalPostsTracked": 19,
+      "lastActivityDate": "2026-01-10T08:00:00Z",
+      "notes": "Travel blogger, seasonal content. Resume tracking in summer.",
+      "tags": ["travel"]
+    },
+    {
+      "id": "ta-008",
+      "username": "minimaldesigns_",
+      "displayName": "Minimal Designs",
+      "avatar": "https://i.pravatar.cc/150?u=minimaldesigns",
+      "platform": "instagram",
+      "status": "active",
+      "followers": 155600,
+      "totalPostsTracked": 112,
+      "lastActivityDate": "2026-03-16T19:00:00Z",
+      "notes": "",
+      "tags": []
+    }
+  ]
+}

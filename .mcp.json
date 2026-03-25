@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/mcp?project_ref=vailyqtgvxqlsrvwkmwy&features=docs%2Cdatabase%2Caccount%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
+    },
+    "apify": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "mcp-remote",
+        "https://mcp.apify.com/?tools=actors,docs,clockworks/tiktok-scraper,apify/instagram-scraper",
+        "--header",
+        "Authorization: Bearer ${APIFY_API_TOKEN}"
+      ],
+      "env": {
+        "APIFY_API_TOKEN": "${APIFY_API_TOKEN}"
+      }
+    }
+  }
+}

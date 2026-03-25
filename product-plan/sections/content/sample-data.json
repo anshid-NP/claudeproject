@@ -1,0 +1,193 @@
+{
+  "_meta": {
+    "models": {
+      "ContentItem": "A content item (photo, video, or carousel) from a tracked social media account. Discriminated by contentType field.",
+      "ContentAccount": "The social media account that published the content.",
+      "Platform": "The social media platform (Instagram, TikTok, or Twitter)."
+    },
+    "relationships": [
+      "Each ContentItem belongs to one ContentAccount",
+      "Each ContentItem belongs to one Platform",
+      "ContentAccount has many ContentItems"
+    ]
+  },
+  "trackedAccounts": [
+    {
+      "id": "ta-001",
+      "username": "naturewanderer",
+      "displayName": "Nature Wanderer",
+      "avatar": "https://i.pravatar.cc/150?u=naturewanderer",
+      "platform": "instagram"
+    },
+    {
+      "id": "ta-002",
+      "username": "chloedances",
+      "displayName": "Chloe Martin",
+      "avatar": "https://i.pravatar.cc/150?u=chloedances",
+      "platform": "tiktok"
+    },
+    {
+      "id": "ta-003",
+      "username": "techpulse_daily",
+      "displayName": "Tech Pulse Daily",
+      "avatar": "https://i.pravatar.cc/150?u=techpulse",
+      "platform": "twitter"
+    },
+    {
+      "id": "ta-005",
+      "username": "urban_sketcher",
+      "displayName": "Urban Sketcher",
+      "avatar": "https://i.pravatar.cc/150?u=urbansketcher",
+      "platform": "instagram"
+    },
+    {
+      "id": "ta-006",
+      "username": "comedy_bytes",
+      "displayName": "Comedy Bytes",
+      "avatar": "https://i.pravatar.cc/150?u=comedybytes",
+      "platform": "tiktok"
+    },
+    {
+      "id": "ta-008",
+      "username": "minimaldesigns_",
+      "displayName": "Minimal Designs",
+      "avatar": "https://i.pravatar.cc/150?u=minimaldesigns",
+      "platform": "instagram"
+    }
+  ],
+  "items": [
+    {
+      "id": "post-001", "contentType": "photo", "accountId": "ta-001", "platform": "instagram",
+      "imageUrl": "https://picsum.photos/seed/mountain1/800/800",
+      "caption": "Golden hour at the summit. The world feels infinite from up here.",
+      "publishedAt": "2026-03-17T07:45:00Z", "hasPhoto": true,
+      "originalUrl": "https://instagram.com/p/post001",
+      "stats": { "likes": 12480, "comments": 342, "shares": 891, "engagementRate": 4.82, "reach": 284000, "impressions": 310500, "postTime": "07:45 AM", "bestPerformingTime": "08:00 AM", "daysSincePosted": 1 }
+    },
+    {
+      "id": "post-002", "contentType": "photo", "accountId": "ta-001", "platform": "instagram",
+      "imageUrl": "https://picsum.photos/seed/forest2/800/800",
+      "caption": "Misty mornings in the Pacific Northwest. This trail never gets old.",
+      "publishedAt": "2026-03-14T06:20:00Z", "hasPhoto": true,
+      "originalUrl": "https://instagram.com/p/post002",
+      "stats": { "likes": 8920, "comments": 215, "shares": 567, "engagementRate": 3.41, "reach": 198000, "impressions": 221000, "postTime": "06:20 AM", "bestPerformingTime": "07:00 AM", "daysSincePosted": 4 }
+    },
+    {
+      "id": "post-003", "contentType": "photo", "accountId": "ta-003", "platform": "twitter",
+      "imageUrl": null,
+      "caption": "The real question isn't whether AI will replace developers — it's whether developers who use AI will replace those who don't.",
+      "publishedAt": "2026-03-16T14:30:00Z", "hasPhoto": false,
+      "originalUrl": "https://twitter.com/techpulse_daily/status/post003",
+      "stats": { "likes": 2340, "comments": 189, "shares": 1420, "engagementRate": 4.41, "reach": 89500, "impressions": 112000, "postTime": "02:30 PM", "bestPerformingTime": "01:00 PM", "daysSincePosted": 2 }
+    },
+    {
+      "id": "post-005", "contentType": "photo", "accountId": "ta-005", "platform": "instagram",
+      "imageUrl": "https://picsum.photos/seed/sketch5/800/800",
+      "caption": "Quick pen sketch of the old bookshop on Elm Street.",
+      "publishedAt": "2026-03-15T16:45:00Z", "hasPhoto": true,
+      "originalUrl": "https://instagram.com/p/post005",
+      "stats": { "likes": 3150, "comments": 98, "shares": 210, "engagementRate": 8.27, "reach": 41800, "impressions": 48200, "postTime": "04:45 PM", "bestPerformingTime": "05:00 PM", "daysSincePosted": 3 }
+    },
+    {
+      "id": "post-006", "contentType": "photo", "accountId": "ta-008", "platform": "instagram",
+      "imageUrl": "https://picsum.photos/seed/minimal6/800/800",
+      "caption": "Less, but better.",
+      "publishedAt": "2026-03-16T19:00:00Z", "hasPhoto": true,
+      "originalUrl": "https://instagram.com/p/post006",
+      "stats": { "likes": 7620, "comments": 156, "shares": 430, "engagementRate": 5.27, "reach": 155600, "impressions": 172000, "postTime": "07:00 PM", "bestPerformingTime": "07:00 PM", "daysSincePosted": 2 }
+    },
+    {
+      "id": "vid-001", "contentType": "video", "accountId": "ta-002", "platform": "tiktok",
+      "thumbnailUrl": "https://picsum.photos/seed/dance-vid1/800/800",
+      "videoUrl": "https://example.com/videos/dance-vid1.mp4",
+      "previewUrl": "https://example.com/videos/dance-vid1-preview.mp4",
+      "caption": "New choreo just dropped! Took me 3 hours to learn this one 🔥",
+      "duration": 47, "publishedAt": "2026-03-17T10:30:00Z",
+      "originalUrl": "https://tiktok.com/@chloedances/video/vid001",
+      "stats": { "likes": 89200, "comments": 3420, "shares": 12800, "views": 2140000, "engagementRate": 4.93, "reach": 1420000, "impressions": 2650000, "postTime": "10:30 AM", "bestPerformingTime": "10:00 AM", "daysSincePosted": 1 }
+    },
+    {
+      "id": "vid-002", "contentType": "video", "accountId": "ta-001", "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/nature-vid2/800/800",
+      "videoUrl": "https://example.com/videos/nature-vid2.mp4",
+      "previewUrl": "https://example.com/videos/nature-vid2-preview.mp4",
+      "caption": "Sunrise timelapse from the summit of Mt. Rainier.",
+      "duration": 62, "publishedAt": "2026-03-15T06:00:00Z",
+      "originalUrl": "https://instagram.com/reel/vid002",
+      "stats": { "likes": 18700, "comments": 520, "shares": 2100, "views": 342000, "engagementRate": 6.24, "reach": 284000, "impressions": 398000, "postTime": "06:00 AM", "bestPerformingTime": "07:00 AM", "daysSincePosted": 3 }
+    },
+    {
+      "id": "vid-003", "contentType": "video", "accountId": "ta-006", "platform": "tiktok",
+      "thumbnailUrl": "https://picsum.photos/seed/comedy-vid3/800/800",
+      "videoUrl": "https://example.com/videos/comedy-vid3.mp4",
+      "previewUrl": "https://example.com/videos/comedy-vid3-preview.mp4",
+      "caption": "POV: You explain to your non-tech friend what an API is 😂",
+      "duration": 31, "publishedAt": "2026-03-16T12:15:00Z",
+      "originalUrl": "https://tiktok.com/@comedy_bytes/video/vid003",
+      "stats": { "likes": 56300, "comments": 2180, "shares": 9400, "views": 1580000, "engagementRate": 4.29, "reach": 530000, "impressions": 1820000, "postTime": "12:15 PM", "bestPerformingTime": "12:00 PM", "daysSincePosted": 2 }
+    },
+    {
+      "id": "vid-006", "contentType": "video", "accountId": "ta-008", "platform": "instagram",
+      "thumbnailUrl": "https://picsum.photos/seed/minimal-vid6/800/800",
+      "videoUrl": "https://example.com/videos/minimal-vid6.mp4",
+      "previewUrl": "https://example.com/videos/minimal-vid6-preview.mp4",
+      "caption": "Process reel: designing a brand identity from scratch in 90 seconds.",
+      "duration": 90, "publishedAt": "2026-03-13T18:30:00Z",
+      "originalUrl": "https://instagram.com/reel/vid006",
+      "stats": { "likes": 11400, "comments": 289, "shares": 870, "views": 210000, "engagementRate": 8.06, "reach": 155600, "impressions": 245000, "postTime": "06:30 PM", "bestPerformingTime": "07:00 PM", "daysSincePosted": 5 }
+    },
+    {
+      "id": "car-001", "contentType": "carousel", "accountId": "ta-001", "platform": "instagram",
+      "originalUrl": "https://instagram.com/p/car001",
+      "slides": [
+        { "url": "https://picsum.photos/seed/car1-s1/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car1-s2/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car1-s3/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car1-s4/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car1-s5/800/800", "type": "image" }
+      ],
+      "caption": "Five stops along the Pacific Coast Highway. Swipe through to see the full journey.",
+      "publishedAt": "2026-03-16T08:00:00Z",
+      "stats": { "likes": 15200, "comments": 410, "shares": 1230, "engagementRate": 5.93, "reach": 284000, "impressions": 325000, "postTime": "08:00 AM", "bestPerformingTime": "08:00 AM", "daysSincePosted": 2 }
+    },
+    {
+      "id": "car-002", "contentType": "carousel", "accountId": "ta-008", "platform": "instagram",
+      "originalUrl": "https://instagram.com/p/car002",
+      "slides": [
+        { "url": "https://picsum.photos/seed/car2-s1/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car2-s2/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car2-s3/800/800", "type": "image" }
+      ],
+      "caption": "Brand identity concept — logo, color palette, and mockups.",
+      "publishedAt": "2026-03-15T19:00:00Z",
+      "stats": { "likes": 9400, "comments": 187, "shares": 560, "engagementRate": 6.52, "reach": 155600, "impressions": 182000, "postTime": "07:00 PM", "bestPerformingTime": "07:00 PM", "daysSincePosted": 3 }
+    },
+    {
+      "id": "car-003", "contentType": "carousel", "accountId": "ta-005", "platform": "instagram",
+      "originalUrl": "https://instagram.com/p/car003",
+      "slides": [
+        { "url": "https://picsum.photos/seed/car3-s1/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car3-s2/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car3-s3/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car3-s4/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car3-s5/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car3-s6/800/800", "type": "image" }
+      ],
+      "caption": "Sketchbook dump — six pages from this week's urban sketching sessions.",
+      "publishedAt": "2026-03-14T15:30:00Z",
+      "stats": { "likes": 4100, "comments": 132, "shares": 290, "engagementRate": 10.81, "reach": 41800, "impressions": 49000, "postTime": "03:30 PM", "bestPerformingTime": "04:00 PM", "daysSincePosted": 4 }
+    },
+    {
+      "id": "car-004", "contentType": "carousel", "accountId": "ta-002", "platform": "tiktok",
+      "originalUrl": "https://tiktok.com/@chloedances/photo/car004",
+      "slides": [
+        { "url": "https://picsum.photos/seed/car4-s1/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car4-s2/800/800", "type": "image" },
+        { "url": "https://picsum.photos/seed/car4-s3/800/800", "type": "image" }
+      ],
+      "caption": "Before / during / after rehearsal. The glow up is real.",
+      "publishedAt": "2026-03-17T11:00:00Z",
+      "stats": { "likes": 38700, "comments": 1560, "shares": 5200, "engagementRate": 3.21, "reach": 1420000, "impressions": 1700000, "postTime": "11:00 AM", "bestPerformingTime": "10:00 AM", "daysSincePosted": 1 }
+    }
+  ]
+}

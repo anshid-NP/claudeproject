@@ -1,0 +1,90 @@
+{
+  "_meta": {
+    "models": {
+      "UserProfile": "The logged-in user's personal profile information.",
+      "TrackedAccountSummary": "A compact summary of a tracked account for display on the profile page.",
+      "ActivityEvent": "A recent event in the system such as a new post detected or account status change."
+    },
+    "relationships": [
+      "UserProfile owns many TrackedAccountSummary entries",
+      "ActivityEvent is associated with the user's actions"
+    ]
+  },
+  "user": {
+    "fullName": "Alex Rivera",
+    "email": "alex.rivera@gmail.com",
+    "avatar": "https://i.pravatar.cc/300?u=alexrivera",
+    "bio": "Social media strategist and content researcher. Tracking trends across Instagram, TikTok, and Twitter to stay ahead of the curve.",
+    "location": "San Francisco, CA",
+    "memberSince": "2025-09-14T00:00:00Z"
+  },
+  "trackedAccounts": [
+    {
+      "id": "ta-001",
+      "username": "naturewanderer",
+      "displayName": "Nature Wanderer",
+      "avatar": "https://i.pravatar.cc/150?u=naturewanderer",
+      "platform": "instagram"
+    },
+    {
+      "id": "ta-002",
+      "username": "chloedances",
+      "displayName": "Chloe Martin",
+      "avatar": "https://i.pravatar.cc/150?u=chloedances",
+      "platform": "tiktok"
+    },
+    {
+      "id": "ta-003",
+      "username": "techpulse_daily",
+      "displayName": "Tech Pulse Daily",
+      "avatar": "https://i.pravatar.cc/150?u=techpulse",
+      "platform": "twitter"
+    },
+    {
+      "id": "ta-006",
+      "username": "comedy_bytes",
+      "displayName": "Comedy Bytes",
+      "avatar": "https://i.pravatar.cc/150?u=comedybytes",
+      "platform": "tiktok"
+    },
+    {
+      "id": "ta-008",
+      "username": "minimaldesigns_",
+      "displayName": "Minimal Designs",
+      "avatar": "https://i.pravatar.cc/150?u=minimaldesigns",
+      "platform": "instagram"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "act-001",
+      "type": "new_post",
+      "message": "New carousel detected from @chloedances",
+      "timestamp": "2026-03-17T11:02:00Z"
+    },
+    {
+      "id": "act-002",
+      "type": "new_post",
+      "message": "New video detected from @comedy_bytes",
+      "timestamp": "2026-03-17T08:05:00Z"
+    },
+    {
+      "id": "act-003",
+      "type": "account_paused",
+      "message": "Tracking paused for @fitfuel_recipes",
+      "timestamp": "2026-03-16T22:10:00Z"
+    },
+    {
+      "id": "act-004",
+      "type": "account_added",
+      "message": "Started tracking @minimaldesigns_ on Instagram",
+      "timestamp": "2026-03-16T12:00:00Z"
+    },
+    {
+      "id": "act-005",
+      "type": "account_resumed",
+      "message": "Tracking resumed for @wanderlust_jay",
+      "timestamp": "2026-03-15T09:30:00Z"
+    }
+  ]
+}

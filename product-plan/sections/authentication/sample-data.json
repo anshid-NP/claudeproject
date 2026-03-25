@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "models": {
+      "User": "A registered user of ContentRadar with authentication credentials and profile information.",
+      "OtpCode": "A time-limited 6-digit verification code sent to a user's email for password reset."
+    },
+    "relationships": [
+      "User receives OtpCode for password reset verification"
+    ]
+  },
+  "users": [
+    {
+      "id": "usr_01",
+      "name": "Alex Morgan",
+      "email": "alex.morgan@example.com",
+      "avatarUrl": null,
+      "createdAt": "2026-01-15T09:30:00Z"
+    },
+    {
+      "id": "usr_02",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "avatarUrl": "https://i.pravatar.cc/150?u=priya",
+      "createdAt": "2026-02-03T14:20:00Z"
+    },
+    {
+      "id": "usr_03",
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "avatarUrl": null,
+      "createdAt": "2026-03-01T08:00:00Z"
+    }
+  ],
+  "loginForm": {
+    "email": "alex.morgan@example.com",
+    "password": "",
+    "rememberMe": false
+  },
+  "signupForm": {
+    "name": "",
+    "email": "",
+    "password": "",
+    "confirmPassword": "",
+    "acceptedTerms": false
+  },
+  "termsAndConditions": {
+    "label": "I agree to the Terms and Conditions",
+    "linkText": "Terms and Conditions",
+    "linkUrl": "/terms-and-conditions",
+    "popupMessage": "Please accept the Terms and Conditions before creating your account."
+  },
+  "forgotPasswordForm": {
+    "email": "alex.morgan@example.com",
+    "otpCode": "482916",
+    "newPassword": "",
+    "confirmNewPassword": ""
+  },
+  "validationErrors": {
+    "emailRequired": "Email address is required.",
+    "emailInvalid": "Please enter a valid email address.",
+    "passwordRequired": "Password is required.",
+    "passwordTooShort": "Password must be at least 8 characters.",
+    "passwordMismatch": "Passwords do not match.",
+    "nameRequired": "Full name is required.",
+    "otpInvalid": "Invalid code. Please check your email and try again.",
+    "otpExpired": "This code has expired. Please request a new one.",
+    "invalidCredentials": "Incorrect email or password."
+  }
+}

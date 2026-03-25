@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "models": {
+      "AppearanceSettings": "The user's selected theme preference.",
+      "AccountSettings": "Account-level settings like password change status."
+    },
+    "relationships": [
+      "All settings belong to the currently logged-in user"
+    ]
+  },
+  "appearance": {
+    "theme": "system"
+  }
+}
